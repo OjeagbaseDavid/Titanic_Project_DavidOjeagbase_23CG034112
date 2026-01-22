@@ -1,0 +1,6 @@
+Name: David Ojeagbase
+Matric Number: 23CG034112
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Joblib
+Live URL of Hosted Application: https://titanicprojectdavidojeagbase23cg034112-ngj7d7hdhebduryx4vmhqg.streamlit.app/
+GitHub Repository Link: https://github.com/OjeagbaseDavid/Titanic_Project_DavidOjeagbase_23CG034112
